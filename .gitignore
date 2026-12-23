@@ -1,0 +1,7 @@
+# local only: build tools, sources and previews (kept for the template, never uploaded)
+tools/
+preview/
+
+# never upload Python caches
+__pycache__/
+*.pyc
