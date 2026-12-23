@@ -2,11 +2,6 @@
   <img src="docs/hero.svg" width="100%" alt="Hisham Sheta, Software Engineer. Software, data and systems that people rely on every day: desktop and web, mobile, backend and APIs, AI and data, automation, networks and systems, security.">
 </p>
 
-<p align="center">
-  <a href="mailto:hishamibrahimsheta@gmail.com"><img src="docs/btn-email.svg" height="52" alt="Email me"></a>
-  <a href="https://linkedin.com/in/hisham-sheta"><img src="docs/btn-linkedin.svg" height="52" alt="LinkedIn"></a>
-</p>
-
 <p align="center"><img src="docs/h-skills.svg" width="100%" alt="Skills and tools"></p>
 <p align="center"><img src="docs/skills.svg" width="100%" alt="Skills: languages, web, mobile, desktop and Windows, backend and data, AI and machine learning, data and automation, hardware and IoT, networking and systems, security, architecture, testing and tools, shipping and hosting"></p>
 
@@ -30,8 +25,3 @@
 <p align="center"><img src="docs/now.svg" width="100%" alt="Now building: an academy finance and administration system, and a multi-branch ERP and point-of-sale system"></p>
 
 <p align="center"><img src="docs/footer.svg" width="100%" alt="Thanks for stopping by"></p>
-
-<p align="center">
-  <a href="mailto:hishamibrahimsheta@gmail.com"><img src="docs/btn-email.svg" height="52" alt="Email me"></a>
-  <a href="https://linkedin.com/in/hisham-sheta"><img src="docs/btn-linkedin.svg" height="52" alt="LinkedIn"></a>
-</p>
